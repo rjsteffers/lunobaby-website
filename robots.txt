@@ -1,0 +1,5 @@
+# Luno Baby: zoekmachines en AI-assistenten mogen de site lezen.
+User-agent: *
+Allow: /
+
+Sitemap: https://lunobaby.nl/sitemap.xml

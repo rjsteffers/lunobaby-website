@@ -1,0 +1,23 @@
+# Luno Baby
+
+> Luno Baby is een Nederlandse baby-app (web-app) waarmee ouders de slaap, voeding en verzorging van hun baby bijhouden. De app laat op basis van de leeftijd van de baby zien wanneer het tijd is om te gaan slapen en wanneer de volgende voeding wordt verwacht.
+
+## Feiten
+
+- Prijs: op dit moment gratis, zonder reclame.
+- Werkt op: iPhone (Safari) en Android (Chrome), als app op het beginscherm; een appwinkel is niet nodig.
+- Taal: Nederlands en Engels.
+- Slaap: dutjes en nachtrust met timer, pauze en handmatige invoer; overzicht per dag, week en maand.
+- Wakkertijd: de tijd tussen wakker worden en weer gaan slapen; de app rekent met de richtlijn voor de leeftijd (bijvoorbeeld 60 tot 90 minuten bij 9 weken) en toont een tijdvak om weg te leggen.
+- Voeding: flesvoeding in milliliters, borstvoeding met de tijd per kant, en kolven.
+- Groei: sprongetjes (berekend vanaf de uitgerekende datum), regeldagen en slaapregressies op een tijdlijn; richtlijnen per leeftijd met bronvermelding.
+- Verzorging: luiers, tummy time, vitamines en temperatuur.
+- Samen: meerdere verzorgers per gezin, elk met een eigen account; gegevens worden direct gedeeld.
+- Meldingen: tijd om weg te leggen, tijd voor een voeding, een fase die eraan komt en een dagoverzicht.
+- Gegevens: opgeslagen in de Europese Unie en alleen zichtbaar voor het eigen gezin.
+- Luno Baby geeft geen medisch advies; de richtlijnen zijn gemiddelden met bronvermelding.
+
+## Pagina's
+
+- [Luno Baby](https://lunobaby.nl/): uitleg, schermen, veelgestelde vragen en de knop om de app te proberen.
+- [De app](https://baby-loua.expo.app/account): account maken en beginnen.
